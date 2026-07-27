@@ -1,59 +1,139 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🌾 Hasad (حصاد)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 
-## About Laravel
+> A comprehensive, full-stack web application designed to digitize agricultural land leasing, farm management, and crop trading.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 📋 Table of Contents
+- [About The Project](#about-the-project)
+- [System Architecture](#system-architecture)
+- [Key Features](#key-features)
+- [Tech Stack](#tech-stack)
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+- [Usage](#usage)
+- [Project Documentation](#project-documentation)
+- [Contact](#contact)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## 📖 About The Project
+**Hasad** is built to bridge the gap in agricultural management by providing a centralized, digital platform that covers the entire agricultural lifecycle. From generating land lease contracts to daily farm management and finally selling harvested crops on an integrated e-commerce marketplace, Hasad streamlines operations for all stakeholders.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+### Target Users:
+*   **Farmers:** Manage crops, track equipment, and sell products.
+*   **Agricultural Engineers:** Oversee technical tasks, manage shifts, and monitor land health.
+*   **Marketplace Managers:** Handle the e-commerce operations, orders, and financial tracking.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## 🏗 System Architecture
+The application is built using the robust **MVC (Model-View-Controller)** architecture to ensure clean code separation, scalability, and easy maintenance. It utilizes a relational database structure designed specifically to handle complex relationships between land plots, users, contracts, and marketplace inventory.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+---
 
-### Premium Partners
+## ✨ Key Features
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### 🛡️ Role-Based Access Control (RBAC)
+- Secure authentication and authorization.
+- Dedicated dashboards with specific metrics for each user role.
 
-## Contributing
+### 🌱 Land & Farm Management
+- Register and track agricultural land plots.
+- Assign daily tasks and manage operational shifts.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 📜 Lease & Contract Management
+- Automated generation of land lease contracts.
+- Track contract statuses and renewal dates.
 
-## Code of Conduct
+### 🚜 Equipment & Financial Tracking
+- Manage farm equipment lending and returns.
+- Monitor financial transactions, expenses, and revenue.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 🛒 Integrated E-commerce Marketplace
+- A dedicated storefront for trading harvested crops.
+- Order management and inventory tracking.
+- Automated comprehensive reporting.
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 💻 Tech Stack
+- **Backend Framework:** Laravel (PHP)
+- **Frontend:** Blade Templates, Bootstrap
+- **Database:** MySQL
+- **Architecture:** MVC
 
-## License
+---
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## 🚀 Getting Started
+To get a local copy up and running, follow these simple steps.
+
+### Prerequisites
+Make sure you have the following installed on your machine:
+- PHP >= 8.1
+- Composer
+- MySQL
+- Node.js & NPM (for frontend assets)
+
+### Installation
+
+1. **Clone the repo**
+   ```sh
+   git clone https://github.com/Mohamed/hasad.git
+   ```
+2. **Navigate to the project directory**
+   ```sh
+   cd hasad
+   ```
+3. **Install PHP dependencies**
+   ```sh
+   composer install
+   ```
+4. **Install NPM packages**
+   ```sh
+   npm install && npm run build
+   ```
+5. **Set up environment variables**
+   - Copy the `.env.example` file and rename it to `.env`.
+   ```sh
+   cp .env.example .env
+   ```
+   - Update the database credentials in the `.env` file:
+   ```env
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=hasad_db
+   DB_USERNAME=root
+   DB_PASSWORD=
+   ```
+6. **Generate application key**
+   ```sh
+   php artisan key:generate
+   ```
+7. **Run database migrations and seeders**
+   ```sh
+   php artisan migrate --seed
+   ```
+8. **Start the local development server**
+   ```sh
+   php artisan serve
+   ```
+   The application will now be running on `http://localhost:8000`.
+
+---
+
+## 📚 Project Documentation
+System design documents, including **Use Case Diagrams** and **Class Diagrams**, are maintained to ensure smooth development and scalability. 
+
+---
+
+## 📫 Contact
+**Mohamed**
+
+Project Link: [https://github.com/Mohamed/hasad](https://github.com/Mohamed/hasad)
